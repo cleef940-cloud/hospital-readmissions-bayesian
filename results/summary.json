@@ -1,0 +1,20 @@
+{
+  "source": "notebooks/analysis.ipynb",
+  "cohort_hospitals": 2316,
+  "discharges": 858817,
+  "readmissions": 169065,
+  "cohort_raw_rate": 0.19686,
+  "typical_hospital_rate": 0.19532,
+  "typical_hospital_rate_eti95": [0.19385, 0.19675],
+  "sigma_mean": 0.153,
+  "sigma_eti95": [0.144, 0.162],
+  "divergences": 0,
+  "max_rhat_hospital_rates": 1.0094,
+  "min_bulk_ess_hospital_rates": 7095,
+  "n_prob_worse_ge_0_95": 139,
+  "n_prob_worse_le_0_05": 160,
+  "n_uncertain": 2017,
+  "ppc_observed_rate_sd": 0.0398,
+  "ppc_replicated_rate_sd_mean": 0.0379,
+  "ppc_p_sd": 0.004
+}

@@ -1,0 +1,10 @@
+.venv/
+data/hrrp_hospital_downloaded.csv
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.pytensor/
+*.nc
+.DS_Store
